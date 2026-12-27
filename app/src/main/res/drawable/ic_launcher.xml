@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Dark backdrop -->
+    <path
+        android:fillColor="#0E1017"
+        android:pathData="M0,0h108v108h-108z" />
+    <!-- Smoked glass squircle -->
+    <path
+        android:pathData="M30,18 L78,18 Q90,18 90,30 L90,78 Q90,90 78,90 L30,90 Q18,90 18,78 L18,30 Q18,18 30,18 Z"
+        android:strokeWidth="2.4">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="90"
+                android:endY="90"
+                android:startX="18"
+                android:startY="18"
+                android:type="linear">
+                <item android:color="#52586A" android:offset="0.0" />
+                <item android:color="#3A3F50" android:offset="0.5" />
+                <item android:color="#2E3240" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:endX="90"
+                android:endY="90"
+                android:startX="18"
+                android:startY="18"
+                android:type="linear">
+                <item android:color="#C8B2FF" android:offset="0.0" />
+                <item android:color="#FFA6E8" android:offset="0.5" />
+                <item android:color="#66F6E0" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Glowing capsule bar hint -->
+    <path
+        android:fillColor="#262932"
+        android:pathData="M36,30 L72,30 Q79,30 79,37 Q79,44 72,44 L36,44 Q29,44 29,37 Q29,30 36,30 Z"
+        android:strokeWidth="1.6">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:endX="79"
+                android:endY="37"
+                android:startX="29"
+                android:startY="37"
+                android:type="linear">
+                <item android:color="#C6A6FF" android:offset="0.0" />
+                <item android:color="#FFA6E8" android:offset="0.5" />
+                <item android:color="#66F6E0" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Main 4-point AI sparkle inside -->
+    <path
+        android:fillColor="#F0F2F7"
+        android:pathData="M54,49 Q56,61 68,63 Q56,65 54,77 Q52,65 40,63 Q52,61 54,49 Z" />
+    <!-- Secondary small sparkle -->
+    <path
+        android:fillColor="#66F6E0"
+        android:pathData="M39,50 Q40,54 44,55 Q40,56 39,60 Q38,56 34,55 Q38,54 39,50 Z" />
+    <!-- Toolbar mini dots -->
+    <path android:fillColor="#C8B2FF" android:pathData="M42,37 m-2.6,0 a2.6,2.6 0,1,0 5.2,0 a2.6,2.6 0,1,0 -5.2,0" />
+    <path android:fillColor="#F0F2F7" android:pathData="M54,37 m-2.6,0 a2.6,2.6 0,1,0 5.2,0 a2.6,2.6 0,1,0 -5.2,0" />
+    <path android:fillColor="#66F6E0" android:pathData="M66,37 m-2.6,0 a2.6,2.6 0,1,0 5.2,0 a2.6,2.6 0,1,0 -5.2,0" />
+</vector>

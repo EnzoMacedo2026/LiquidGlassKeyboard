@@ -47,8 +47,8 @@ jobs:
           test -f app/build.gradle.kts
           test -f app/src/main/AndroidManifest.xml
 
-      - name: Build APK
-        run: gradle --no-daemon clean assembleDebug
+      - name: Test, lint and build APK
+        run: gradle --no-daemon clean testDebugUnitTest assembleDebug lintDebug
 
       - name: Verify APK
         run: test -s app/build/outputs/apk/debug/app-debug.apk
