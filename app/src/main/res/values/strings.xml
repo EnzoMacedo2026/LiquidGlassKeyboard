@@ -3,8 +3,16 @@
     <string name="app_name">Liquid Glass Keyboard</string>
     <string name="keyboard_name">Liquid Glass Keyboard</string>
     <string name="keyboard_language">Português (Brasil)</string>
-    <string name="intro">Teclado experimental com visual translúcido.</string>
+    <string name="intro">Teclado translúcido experimental · PT-BR</string>
     <string name="enable_keyboard">Ativar teclado</string>
     <string name="choose_keyboard">Selecionar teclado</string>
-    <string name="instructions">1. Ative o Liquid Glass Keyboard.\n2. Volte e selecione-o como teclado atual.\n\nO desfoque depende do suporte do Android e da One UI.</string>
+    <string name="status_ready">Teclado ativado e selecionado</string>
+    <string name="status_enabled_not_selected">Ativado — falta selecionar</string>
+    <string name="status_not_enabled">Ainda não ativado nas configurações</string>
+    <string name="preview_label">PRÉVIA</string>
+    <string name="section_theme">TEMA DE VIDRO</string>
+    <string name="section_clarity">TRANSPARÊNCIA</string>
+    <string name="section_test">TESTE RÁPIDO</string>
+    <string name="test_hint">Toque aqui para testar o teclado...</string>
+    <string name="instructions">1. Ative o Liquid Glass Keyboard nas configurações.\n2. Volte e selecione-o como teclado atual.\n3. Alterne o tema pela barra superior do próprio teclado ou acima.\n\nO desfoque de fundo depende do suporte do Android e da One UI.</string>
 </resources>
